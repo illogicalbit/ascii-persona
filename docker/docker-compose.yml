@@ -1,0 +1,8 @@
+services:
+  ascii-persona:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "3001:3001"
+    restart: unless-stopped
